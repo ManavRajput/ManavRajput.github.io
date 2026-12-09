@@ -125,8 +125,9 @@ export const featuredProjects: Project[] = [
     repo: gh("AI-Media-Content-Backend-"),
     year: "2025",
     summary:
-      "Backend for AI-generated social media posts and professional emails, with a RAG pipeline that ingests and retrieves knowledge chunks for grounded content.",
-    tags: ["LangGraph", "RAG", "FAISS", "FastAPI", "OpenAI"],
+      "Built at Ironbook.ai: a backend that turns one prompt into a full marketing campaign (emails, Instagram, X, WhatsApp and WeChat posts) using LangGraph agents and a RAG pipeline over uploaded PDFs, CSVs and scans.",
+    highlight: "Cut campaign creation from 4–5 weeks to 2–3 minutes",
+    tags: ["LangGraph", "RAG", "FAISS", "PostgreSQL", "FastAPI"],
   },
   {
     name: "FastAPI Wrapper for Stanford STORM",

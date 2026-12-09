@@ -24,7 +24,7 @@ Python, TensorFlow, Keras, Hugging Face, Pandas, NumPy, deep learning (CNN, LSTM
 
 ## Featured projects
 - [AI Inventory Manager for Kirana Shops](https://github.com/ManavRajput/Inventory-Management): agentic AI inventory system with FastAPI backend, PostgreSQL and a natural-language Telegram bot; helped reduce stock-outs by 20%.
-- [AI Media Content Backend](https://github.com/ManavRajput/AI-Media-Content-Backend-): LangGraph + RAG (FAISS) backend that generates social media posts and professional emails.
+- [AI Media Content Backend](https://github.com/ManavRajput/AI-Media-Content-Backend-): built at Ironbook.ai; LangGraph agents + RAG (FAISS, PostgreSQL) turn one prompt into a full marketing campaign, cutting creation time from 4–5 weeks to 2–3 minutes.
 - [FastAPI Wrapper for Stanford STORM](https://github.com/ManavRajput/storm_wraped_Fastapi): REST API around STORM with Gemini, streaming and Docker.
 - [Trading-AI](https://github.com/ManavRajput/Trading-AI): multi-agent crypto trading framework with agent voting (work in progress).
 - [Sign Language Detection](https://github.com/ManavRajput/Weekend-Warriors): CNN/LSTM action recognition; HackMol hackathon finalist, NIT Jalandhar.
