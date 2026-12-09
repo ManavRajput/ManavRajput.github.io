@@ -1,0 +1,36 @@
+# Manav Pathania
+
+> AI/ML engineer and M.Sc. student in Artificial Intelligence for Industrial Applications at OTH Amberg-Weiden (Amberg, Bavaria, Germany). Over a year of hands-on experience building multi-agent LLM systems, RAG pipelines, NLP applications and AWS ML pipelines. Looking for a Werkstudent (working student) role in AI, ML or data: up to 20 h/week in the semester, full-time in breaks, can start now. Based in Amberg; open to Nürnberg, Erlangen, Regensburg, hybrid or remote. English fluent, German A1 (learning).
+
+## Contact
+- Email: manavpathania83@gmail.com
+- LinkedIn: https://www.linkedin.com/in/manavneural-networks/
+- GitHub: https://github.com/ManavRajput
+- CV (PDF): https://manavrajput.github.io/Manav_Pathania_CV.pdf
+- Portfolio: https://manavrajput.github.io/
+
+## Experience
+- AI Engineer, Eastri / Khwaaish.ai, Mumbai (Sep 2025 – Sep 2026): co-developed the MVP of a unified AI assistant across Indian e-commerce and service apps; designed a multi-agent RAG prototype that saves users 15+ hours per week.
+- AI/ML Engineer Intern, Ironbook.ai, Singapore (Jun 2025 – Sep 2025): RAG pipelines (+15% content relevance); multi-agent LLM workflows with LangGraph and FastAPI (-80% manual work); AWS SageMaker optimisation (-30% training time).
+- Data Science Intern, CETPA Infotech, Noida (Jun 2024 – Aug 2024): Power BI dashboards and SQL optimisation (2x faster reporting).
+
+## Education
+- M.Sc. Artificial Intelligence for Industrial Applications, OTH Amberg-Weiden, Oct 2026 – present
+- B.Tech. Computer Science & Engineering, GNA University, India, 2021 – 2025
+- AWS Certified AI Practitioner (valid until Sep 2028)
+
+## Skills
+Python, TensorFlow, Keras, Hugging Face, Pandas, NumPy, deep learning (CNN, LSTM, GPT), NLP, LangGraph, LangChain, RAG, multi-agent systems, prompt engineering, FastAPI, REST APIs, Docker, Git, Playwright, MLOps, AWS (SageMaker, Bedrock, RDS), PostgreSQL, MongoDB, SQL, FAISS, Power BI.
+
+## Featured projects
+- [AI Inventory Manager for Kirana Shops](https://github.com/ManavRajput/Inventory-Management): agentic AI inventory system with FastAPI backend, PostgreSQL and a natural-language Telegram bot; helped reduce stock-outs by 20%.
+- [AI Media Content Backend](https://github.com/ManavRajput/AI-Media-Content-Backend-): LangGraph + RAG (FAISS) backend that generates social media posts and professional emails.
+- [FastAPI Wrapper for Stanford STORM](https://github.com/ManavRajput/storm_wraped_Fastapi): REST API around STORM with Gemini, streaming and Docker.
+- [Trading-AI](https://github.com/ManavRajput/Trading-AI): multi-agent crypto trading framework with agent voting (work in progress).
+- [Sign Language Detection](https://github.com/ManavRajput/Weekend-Warriors): CNN/LSTM action recognition; HackMol hackathon finalist, NIT Jalandhar.
+- [PDF Summariser](https://github.com/ManavRajput/AiInternTask): parallel PDF summarisation (TextRank) and keyword extraction (TF-IDF) into MongoDB.
+
+## Other projects
+- [Potato Leaf Disease Classifier](https://github.com/ManavRajput/Potato-Leaf-Classifier): CNN image classifier (TensorFlow).
+- [Air Quality Index](https://github.com/ManavRajput/Air-Quality-Index), [Travel Insurance Prediction](https://github.com/ManavRajput/Insurance-Buying-Prediction), [Handwritten Digits](https://github.com/ManavRajput/Tensorflow): early TensorFlow models.
+- [Spyder Voice Assistant](https://github.com/ManavRajput/SypderChatBot), [DevOps practice](https://github.com/ManavRajput/DEVOPS-D2), [Shell scripting](https://github.com/ManavRajput/Shell_Scripting), [Gaming landing page](https://github.com/ManavRajput/Website).
