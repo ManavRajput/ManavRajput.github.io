@@ -228,7 +228,7 @@ function Skills() {
 
 function Education() {
   return (
-    <Section id="education" title="Education & certificate" kicker="Studying in Germany">
+    <Section id="education" title="Education, certificate & publication" kicker="Studying in Germany">
       <div className="edu">
         {education.map((e) => (
           <div key={e.degree} className="card">

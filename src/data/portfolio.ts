@@ -8,7 +8,7 @@ export const profile = {
   title: "AI / ML Engineer",
   tagline: "Master's student in AI for Industrial Applications, looking for a working student (Werkstudent) role in AI.",
   summary:
-    "AI/ML engineer with over a year of hands-on experience building agentic AI systems, RAG pipelines, NLP applications and cloud-based ML pipelines on AWS. I like turning messy real-world problems into working products, and I now bring that mindset to Germany, where I study AI for Industrial Applications at OTH Amberg-Weiden.",
+    "AI/ML engineer with over a year of hands-on experience building agentic AI systems, RAG pipelines and NLP applications. I like turning messy real-world problems into working products, and I now bring that mindset to Germany, where I study AI for Industrial Applications at OTH Amberg-Weiden.",
   location: "Amberg, Bavaria, Germany",
   email: "manavpathania83@gmail.com",
   linkedin: "https://www.linkedin.com/in/manavneural-networks/",
@@ -45,7 +45,7 @@ export const experience: Job[] = [
     dates: "Sep 2025 – Sep 2026",
     points: [
       "Co-developed the MVP of a unified AI assistant that handles tasks across Indian e-commerce and service apps (Swiggy, Flipkart, Amazon, Uber, Zepto, Blinkit and others).",
-      "Designed a multi-agent prototype for automation and orchestration. The RAG-based system saves users 15+ hours per week.",
+      "Designed a RAG-based multi-agent prototype whose sub-agents handle tasks such as shopping, travel booking and payments from a single command. Tested within our own groups.",
     ],
     tags: ["Multi-agent systems", "RAG", "LLMs", "Automation"],
   },
@@ -55,18 +55,18 @@ export const experience: Job[] = [
     place: "Singapore (remote)",
     dates: "Jun 2025 – Sep 2025",
     points: [
-      "Built RAG pipelines that improved content relevance by 15%.",
-      "Orchestrated multi-agent LLM workflows with LangGraph and FastAPI, cutting manual work by 80%.",
-      "Optimised AWS SageMaker deployments, reducing model training time by 30%.",
+      "Built RAG pipelines to make generated content more relevant.",
+      "Automated manual content work with multi-agent LLM workflows in LangGraph and FastAPI.",
+      "Used AWS Bedrock for model inference.",
     ],
-    tags: ["LangGraph", "FastAPI", "AWS SageMaker", "RAG"],
+    tags: ["LangGraph", "FastAPI", "AWS Bedrock", "RAG"],
   },
   {
     role: "Data Science Intern",
     company: "CETPA Infotech Pvt Ltd",
     place: "Noida, India",
     dates: "Jun 2024 – Aug 2024",
-    points: ["Created Power BI dashboards and optimised SQL queries for 2x faster reporting."],
+    points: ["Created Power BI dashboards and optimised SQL queries to speed up reporting."],
     tags: ["Power BI", "SQL", "Data analysis"],
   },
 ];
@@ -88,12 +88,13 @@ export const education = [
 
 export const certificates = [
   { name: "AWS Certified AI Practitioner", issuer: "Amazon Web Services", valid: "Valid until Sep 2028" },
+  { name: "Paper: Skin Disease Classification Using Convolutional Neural Network", issuer: "Second author · Journal of Management & Technology, GNA University, Vol. 16 No. 1", valid: "Jan – Jun 2025" },
 ];
 
 export const skills: { group: string; items: string[] }[] = [
   { group: "Programming & ML", items: ["Python", "TensorFlow", "Keras", "Hugging Face", "Pandas", "NumPy", "Deep Learning (CNN, LSTM, GPT)", "NLP"] },
   { group: "AI engineering", items: ["LangGraph", "LangChain", "RAG", "Multi-agent systems", "Prompt engineering", "FastAPI", "REST APIs", "Docker", "Git", "Playwright", "MLOps"] },
-  { group: "Cloud & data", items: ["AWS (SageMaker, Bedrock, RDS)", "PostgreSQL", "MongoDB", "SQL", "FAISS", "Power BI"] },
+  { group: "Cloud & data", items: ["AWS (Bedrock, RDS)", "PostgreSQL", "MongoDB", "SQL", "FAISS", "Power BI"] },
   { group: "Soft skills", items: ["Team leadership", "Clear communication", "Collaborative problem solving"] },
 ];
 
@@ -117,16 +118,16 @@ export const featuredProjects: Project[] = [
     year: "2025",
     summary:
       "Agentic AI inventory system for small shops: a FastAPI backend for products, orders and users, plus a Telegram bot that turns natural-language messages into stock checks and orders.",
-    highlight: "Helped reduce stock-outs by 20%",
+    highlight: "Built with AI coding tools, tried out in a small family-run shop",
     tags: ["Agentic AI", "LangChain", "FastAPI", "PostgreSQL", "Telegram bot"],
   },
   {
-    name: "AI Media Content Backend",
+    name: "AI Media Content Generation",
     repo: gh("AI-Media-Content-Backend-"),
     year: "2025",
     summary:
-      "Built at Ironbook.ai: a backend that turns one prompt into a full marketing campaign (emails, Instagram, X, WhatsApp and WeChat posts) using LangGraph agents and a RAG pipeline over uploaded PDFs, CSVs and scans.",
-    highlight: "Cut campaign creation from 4–5 weeks to 2–3 minutes",
+      "Prototype built at Ironbook.ai: turns one prompt into campaign drafts (emails, Instagram, X, WhatsApp and WeChat posts) in minutes using LangGraph agents and a RAG pipeline over uploaded PDFs, CSVs and scans.",
+    highlight: "The company now lists a solution with the same name",
     tags: ["LangGraph", "RAG", "FAISS", "PostgreSQL", "FastAPI"],
   },
   {
