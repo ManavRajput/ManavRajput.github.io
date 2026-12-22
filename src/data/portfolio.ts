@@ -8,7 +8,7 @@ export const profile = {
   title: "AI / ML Engineer",
   tagline: "Master's student in AI for Industrial Applications, looking for a working student (Werkstudent) role in AI.",
   summary:
-    "AI/ML engineer with over a year of hands-on experience building agentic AI systems, RAG pipelines and NLP applications. I like turning messy real-world problems into working products, and I now bring that mindset to Germany, where I study AI for Industrial Applications at OTH Amberg-Weiden.",
+    "AI/ML engineer with hands-on experience from three AI and data internships, including agentic AI systems, RAG pipelines and NLP applications. I like turning messy real-world problems into working products, and I now bring that mindset to Germany, where I study AI for Industrial Applications at OTH Amberg-Weiden.",
   location: "Amberg, Bavaria, Germany",
   email: "manavpathania83@gmail.com",
   linkedin: "https://www.linkedin.com/in/manavneural-networks/",
@@ -23,8 +23,8 @@ export const quickFacts: { label: string; value: string }[] = [
   { label: "Looking for", value: "Werkstudent / working student in AI, ML or data" },
   { label: "Availability", value: "Up to 20 h/week in semester, full-time in breaks. Can start now." },
   { label: "Location", value: "Amberg. Open to Nürnberg, Erlangen, Regensburg, hybrid or remote." },
-  { label: "Languages", value: "English: fluent (professional). German: A1, learning." },
-  { label: "Experience", value: "1+ year in AI engineering across 3 roles" },
+  { label: "Languages", value: "English: C1 (IELTS 7.5). German: A1, learning." },
+  { label: "Experience", value: "3 internships in AI and data" },
   { label: "Certificate", value: "AWS Certified AI Practitioner" },
 ];
 
@@ -39,10 +39,10 @@ export type Job = {
 
 export const experience: Job[] = [
   {
-    role: "AI Engineer",
+    role: "AI Intern",
     company: "Eastri / Khwaaish.ai",
     place: "Mumbai, India",
-    dates: "Sep 2025 – Sep 2026",
+    dates: "Oct 2025 – Jan 2026",
     points: [
       "Co-developed the MVP of a unified AI assistant that handles tasks across Indian e-commerce and service apps (Swiggy, Flipkart, Amazon, Uber, Zepto, Blinkit and others).",
       "Designed a RAG-based multi-agent prototype whose sub-agents handle tasks such as shopping, travel booking and payments from a single command. Tested within our own groups.",

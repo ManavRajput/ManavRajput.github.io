@@ -137,7 +137,7 @@ function About() {
 
 function Experience() {
   return (
-    <Section id="experience" title="Work experience" kicker="1+ year in AI engineering">
+    <Section id="experience" title="Work experience" kicker="Three internships in AI and data">
       <ol className="timeline">
         {experience.map((j) => (
           <li key={j.company} className="job">

@@ -1,6 +1,6 @@
 # Manav Pathania
 
-> AI/ML engineer and M.Sc. student in Artificial Intelligence for Industrial Applications at OTH Amberg-Weiden (Amberg, Bavaria, Germany). Over a year of hands-on experience building multi-agent LLM systems, RAG pipelines and NLP applications. Looking for a Werkstudent (working student) role in AI, ML or data: up to 20 h/week in the semester, full-time in breaks, can start now. Based in Amberg; open to Nürnberg, Erlangen, Regensburg, hybrid or remote. English fluent, German A1 (learning).
+> AI/ML engineer and M.Sc. student in Artificial Intelligence for Industrial Applications at OTH Amberg-Weiden (Amberg, Bavaria, Germany). Hands-on experience from three AI and data internships, including multi-agent LLM systems, RAG pipelines and NLP applications. Looking for a Werkstudent (working student) role in AI, ML or data: up to 20 h/week in the semester, full-time in breaks, can start now. Based in Amberg; open to Nürnberg, Erlangen, Regensburg, hybrid or remote. English C1 (IELTS 7.5), German A1 (learning).
 
 ## Contact
 - Email: manavpathania83@gmail.com
@@ -10,7 +10,7 @@
 - Portfolio: https://manavrajput.github.io/
 
 ## Experience
-- AI Engineer, Eastri / Khwaaish.ai, Mumbai (Sep 2025 – Sep 2026): co-developed the MVP of a unified AI assistant across Indian e-commerce and service apps; designed a RAG-based multi-agent prototype whose sub-agents handle tasks such as shopping, travel booking and payments from a single command (tested within our own groups).
+- AI Intern, Eastri / Khwaaish.ai, Mumbai (Oct 2025 – Jan 2026): co-developed the MVP of a unified AI assistant across Indian e-commerce and service apps; designed a RAG-based multi-agent prototype whose sub-agents handle tasks such as shopping, travel booking and payments from a single command (tested within our own groups).
 - AI/ML Engineer Intern, Ironbook.ai, Singapore (Jun 2025 – Sep 2025): RAG pipelines; multi-agent LLM workflows with LangGraph and FastAPI; AWS Bedrock for model inference.
 - Data Science Intern, CETPA Infotech, Noida (Jun 2024 – Aug 2024): Power BI dashboards and SQL optimisation.
 
